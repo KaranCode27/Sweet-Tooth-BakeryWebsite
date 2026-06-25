@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sweet Tooth - Contact Us</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero contact-hero">
+        <div class="contact-hero-content">
+            <span class="contact-label">CONTACT</span>
+            <div class="contact-label-underline"></div>
+            <h1 class="contact-hero-title">Contact Us</h1>
+        </div>
+    </section>
+
+    <section class="contact-get-in-touch">
+        <div class="contact-container-narrow">
+            <div class="git-header">
+                <h2 class="contact-title">GET IN TOUCH</h2>
+            </div>
+
+            <div id="form-message" style="display: none;"></div>
+
+            <form method="post" action="#" class="contact-form-underlined" id="contactForm">
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="first_name">First Name</label>
+                        <input id="first_name" name="first_name" type="text" class="input-underline" required />
+                    </div>
+                    <div class="form-field">
+                        <label for="last_name">Last Name</label>
+                        <input id="last_name" name="last_name" type="text" class="input-underline" required />
+                    </div>
+                    <div class="form-field message-field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" class="input-underline textarea" required></textarea>
+                    </div>
+                    <div class="form-field">
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" class="input-underline" required />
+                    </div>
+                    <div class="form-field">
+                        <label for="phone">Phone</label>
+                        <input id="phone" name="phone" type="text" class="input-underline" />
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="sale-shop-btn">Send Message</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Info: Hours + Social -->
+    <section class="contact-info-section">
+        <div class="contact-container-narrow">
+            <div class="contact-info-grid">
+                <!-- Opening Hours Card -->
+                <div class="schedule-card">
+                    <ul class="schedule-list">
+                        <li class="schedule-row"><span>Monday</span><span>10:00AM - 07:00PM</span></li>
+                        <li class="schedule-row"><span>Tuesday</span><span>10:00AM - 07:00PM</span></li>
+                        <li class="schedule-row"><span>Wednesday</span><span>10:00AM - 07:00PM</span></li>
+                        <li class="schedule-row"><span>Thursday</span><span>10:00AM - 07:00PM</span></li>
+                        <li class="schedule-row"><span>Friday</span><span>10:00AM - 07:00PM</span></li>
+                        <li class="schedule-row"><span>Saturday</span><span>10:00AM - 07:00PM</span></li>
+                        <li class="schedule-row"><span>Sunday</span><span>Closed</span></li>
+                    </ul>
+                </div>
+
+                <!-- Social / Contact Details -->
+                <div class="social-block">
+                    <h3 class="script-title">We Are Social</h3>
+                    <p class="social-desc">Connect with us on social media to stay updated on our latest creations, special offers, and baking tips. Follow our journey as we share the art of baking and the joy of sweet moments.</p>
+                    <div class="social-items">
+                        <div class="social-item"><i class="fa-solid fa-phone"></i><span>+91 9512658745</span></div>
+                        <div class="social-item"><i class="fa-solid fa-house"></i><span>12,housing street,rajkot</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="includes.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Form submission handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const messageDiv = document.getElementById('form-message');
+            const firstName = document.getElementById('first_name').value;
+            
+            messageDiv.innerHTML = `<div class="alert-success">Thanks, ${firstName}! Your message has been received. We'll get back to you soon.</div>`;
+            messageDiv.style.display = 'block';
+            this.reset();
+        });
+    </script>
+</body>
+</html>
+

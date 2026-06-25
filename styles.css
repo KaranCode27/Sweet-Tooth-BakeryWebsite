@@ -1,0 +1,691 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+/* Serif font for all headings - Gallery Title Style */
+h1 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-weight: 400;
+    letter-spacing: 1px;
+    font-size: 5rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-weight: 400;
+    letter-spacing: 1px;
+    font-size: 3.5rem;
+    line-height: 1.3;
+}
+
+h3 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    font-size: 2.5rem;
+    line-height: 1.4;
+}
+
+h4, h5, h6 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+/* Buttons - Serif font for text */
+button, .btn-primary, .btn-secondary, .sale-shop-btn, .about-breadcrumb-btn, 
+.gallery-breadcrumb, .shop-breadcrumb, .more-btn, .category-link-btn, 
+.featured-product-btn, .view-all-btn, .story-btn, .newsletter-btn,
+.shop-add-to-cart-btn, .checkout-button, .add-to-cart-btn {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+
+/* Header Styles - Modern Static Full-Width */
+.header { 
+    background: #071C2F;
+    position: static;
+    width: 100%;
+    z-index: 1000;
+    padding: 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    border-bottom: none;
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1.25rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+}
+
+/* Standard Container Spacing */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Standard Section Spacing */
+section {
+    padding: 4rem 2rem;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo-container:hover {
+    transform: scale(1.02);
+}
+
+.logo-icon {
+    width: 63px;
+    height: 64px;
+    background: url('../images/sweettooth.jpg');
+    transition: all 0.3s ease;
+}
+.logo-icon{
+    background-size: cover;
+}
+
+.logo-icon:hover {
+    transform: rotate(5deg) scale(1.05);
+    box-shadow: 0 6px 20px rgba(30, 58, 138, 0.5);
+}
+
+.logo-icon i {
+    display: none;
+}
+
+
+.logo-text-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.logo-text {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    background: linear-gradient(135deg, #ff8400 0%, #bf7308 50%, #d28a0f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.logo-tagline {
+    font-size: 0.75rem;
+    color: #ffffff;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #EAF2FF;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 0.5rem 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-link::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #FF7A21, #FF9E4A);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #FF8A3D;
+}
+
+.nav-link:hover::before,
+.nav-link.active::before {
+    width: 100%;
+}
+
+
+.nav-icons {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.nav-icons i {
+    font-size: 1.3rem;
+    color: #EAF2FF;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0.5rem;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-icons i:hover {
+    color: #FF8A3D;
+    background: rgba(255, 138, 61, 0.15);
+    transform: scale(1.1);
+}
+
+.cart-icon-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #EAF2FF;
+    transition: all 0.3s ease;
+    padding: 0.5rem;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+.cart-icon-link i {
+    font-size: 1.3rem;
+    color: inherit;
+}
+
+.cart-icon-link:hover {
+    color: #FF8A3D;
+    background: rgba(255, 138, 61, 0.15);
+    transform: scale(1.1);
+}
+
+.cart-count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: linear-gradient(135deg, #FF7A21, #FF9E4A);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.hamburger:hover {
+    background: rgba(255, 138, 61, 0.15);
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: #EAF2FF;
+    transition: 0.3s;
+    border-radius: 2px;
+}
+
+.hamburger:hover span {
+    background: #FF8A3D;
+}
+
+/* Footer Styles - Modern Bakery Theme */
+.footer { 
+    background: linear-gradient(135deg, #061A2C 0%, #051524 50%, #061A2C 100%); 
+    padding: 3rem 2rem 2rem; 
+    position: relative; 
+    color: #fff;
+    margin-top: 0;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #FF7A21, #FF9E4A, #FF7A21);
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-content { 
+    display: grid; 
+    grid-template-columns: 1.5fr 1fr 1.2fr; 
+    gap: 3rem; 
+    margin-bottom: 2rem; 
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.footer-heading { 
+    font-size: 1.1rem; 
+    font-weight: 600; 
+    color: #FF8A3D; 
+    text-transform: uppercase; 
+    letter-spacing: 1.5px; 
+    margin-bottom: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-brand-name {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: #FF8A3D;
+    margin: 0 0 0.5rem 0;
+    letter-spacing: 1px;
+}
+
+.footer-brand-desc {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+    margin: 0 0 1rem 0;
+}
+
+/* Footer Links */
+.footer-links-list,
+.footer-contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.footer-links-list li,
+.footer-contact-list li {
+    margin: 0;
+}
+
+.footer-link { 
+    color: rgba(255, 255, 255, 0.85); 
+    text-decoration: none; 
+    font-size: 0.9rem; 
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.footer-link:hover { 
+    color: #FF8A3D; 
+    transform: translateX(5px);
+}
+
+/* Footer Contact */
+.footer-contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.footer-contact-list li i {
+    color: #FF8A3D;
+    font-size: 0.9rem;
+    width: 18px;
+    text-align: center;
+}
+
+.footer-social {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.social-link { 
+    width: 38px; 
+    height: 38px; 
+    border: 2px solid rgba(255, 138, 61, 0.4); 
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: #FF8A3D; 
+    text-decoration: none; 
+    transition: all 0.3s; 
+    background: rgba(255, 138, 61, 0.1);
+    font-size: 0.95rem;
+}
+
+.social-link:hover { 
+    color: #fff; 
+    background: linear-gradient(135deg, #FF7A21, #FF9E4A);
+    border-color: #FF7A21;
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 4px 12px rgba(255, 138, 61, 0.4);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-copyright { 
+    text-align: center; 
+    color: rgba(255, 255, 255, 0.7); 
+    font-size: 0.85rem; 
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.brand-desc { 
+    color: rgba(255, 255, 255, 0.85); 
+    line-height: 1.8; 
+    max-width: 350px; 
+    margin: 1rem 0 1.5rem;
+    font-size: 0.95rem;
+}
+
+/* Scroll to Top Button */
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #FF7A21, #FF9E4A);
+    border: none;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: all 0.3s;
+}
+
+.scroll-to-top:hover {
+    background: #E7640D;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.scroll-to-top.show {
+    display: flex;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    /* Hero responsive styles are in css/home.css */
+}
+
+/* Footer Responsive */
+@media (max-width: 768px) {
+    .footer {
+        padding: 2rem 1.5rem 1rem;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .footer-brand-name {
+        font-size: 1.25rem;
+    }
+
+    .footer-heading {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem 1.5rem;
+    }
+
+    .logo-text {
+        font-size: 1.2rem;
+    }
+
+    .logo-tagline {
+        font-size: 0.75rem;
+    }
+
+    .logo-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+    }
+
+    .logo-icon::before {
+        font-size: 2rem;
+    }
+
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 74px;
+        flex-direction: column;
+        background: #fff;
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.1);
+        padding: 2rem 0;
+        gap: 1.5rem;
+        backdrop-filter: blur(10px);
+        border-top: 1px solid rgba(255, 145, 164, 0.2);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+        padding: 0.75rem 1rem;
+    }
+
+    .nav-link::before {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .delicious-text {
+        font-size: 3rem;
+    }
+
+    .cakes-title {
+        font-size: 2rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .cake-display {
+        max-width: 300px;
+        height: 400px;
+    }
+
+    .cake-slice {
+        width: 220px;
+        height: 300px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .summer-sale-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .sale-heading {
+        font-size: 2.5rem;
+    }
+
+    .discount-percent {
+        font-size: 2rem;
+    }
+
+    .sale-visual {
+        height: 250px;
+    }
+
+    .main-tart {
+        width: 150px;
+        height: 150px;
+    }
+
+    .partial-tart {
+        width: 120px;
+        height: 120px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .central-strawberry-image {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 2rem auto;
+        width: 200px;
+        height: 200px;
+    }
+
+    .feature-block {
+        padding: 2rem 1rem;
+    }
+
+    .feature-icon-wrapper {
+        width: 80px;
+        height: 80px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+
+    .brand-desc {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contact-item {
+        justify-content: center;
+    }
+
+    .social-media {
+        justify-content: center;
+    }
+
+    .footer-title::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}

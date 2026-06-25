@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Tooth - Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Gallery Hero Section -->
+    <section class="gallery-hero">
+        <div class="gallery-hero-content">
+            <span class="gallery-label">SWEET TOOTH</span>
+            <div class="gallery-label-underline"></div>
+            <h1 class="gallery-hero-title">Gallery</h1>
+            <p class="gallery-hero-subtitle">We invite you to visit our bakery</p>
+            <a href="index.html" class="gallery-breadcrumb">
+                HOME > GALLERY
+            </a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="gallery-container">
+            <!-- Category Filters -->
+            <div class="gallery-filters">
+                <button class="filter-btn" data-category="all">ALL</button>
+                <button class="filter-btn" data-category="cakes">CAKES</button>
+                <button class="filter-btn" data-category="sweets">SWEETS</button>
+                <button class="filter-btn" data-category="chocolates">CHOCOLATES</button>
+                <button class="filter-btn" data-category="bakery">BAKERY</button>
+                <button class="filter-btn" data-category="savouries">SAVOURIES</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Cakes -->
+                <div class="gallery-item" data-category="cakes">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/cake1.jpg" alt="Chocolate Cake" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Desserts</span>
+                            <span class="category-label-large">Cakes</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="cakes">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/cake2.jpg" alt="Naked Cake" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Desserts</span>
+                            <span class="category-label-large">Cakes</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="cakes">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/cake3.jpg" alt="Red Velvet Cake" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Desserts</span>
+                            <span class="category-label-large">Cakes</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="cakes">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/cake5.jpg" alt="Strawberry Cake" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Desserts</span>
+                            <span class="category-label-large">Cakes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sweets -->
+                <div class="gallery-item" data-category="sweets">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/sweet3.jpg" alt="Gulab Jamun" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Sweets</span>
+                            <span class="category-label-large">Traditional</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sweets">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/sweet5.jpg" alt="Rasgulla" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Sweets</span>
+                            <span class="category-label-large">Traditional</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sweets">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/sweet2.jpg" alt="Kaju Katli" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Sweets</span>
+                            <span class="category-label-large">Traditional</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sweets">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/sweet1.jpg" alt="Barfi" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Sweets</span>
+                            <span class="category-label-large">Traditional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chocolates -->
+                <div class="gallery-item" data-category="chocolates">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/choc1.jpg" alt="Chocolate Box" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Chocolates</span>
+                            <span class="category-label-large">Premium</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="chocolates">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/choc3.jpg" alt="Chocolate Truffles" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Chocolates</span>
+                            <span class="category-label-large">Premium</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="chocolates">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/choc2.jpg" alt="Dark Chocolate" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Chocolates</span>
+                            <span class="category-label-large">Premium</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="chocolates">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/choc5.jpg" alt="Milk Chocolate" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Chocolates</span>
+                            <span class="category-label-large">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bakery -->
+                <div class="gallery-item" data-category="bakery">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/bakery2.jpg" alt="Croissant" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Bakery</span>
+                            <span class="category-label-large">Fresh</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bakery">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/bakery1.jpg" alt="Donuts" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Bakery</span>
+                            <span class="category-label-large">Fresh</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bakery">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/bakery.jpg" alt="Bread" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Bakery</span>
+                            <span class="category-label-large">Fresh</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bakery">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/bakery5.jpg" alt="Pastries" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Bakery</span>
+                            <span class="category-label-large">Fresh</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Savouries -->
+                <div class="gallery-item" data-category="savouries">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/s1.jpg" alt="Samosa" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Savouries</span>
+                            <span class="category-label-large">Crispy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="savouries">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/s2.jpg" alt="Kachori" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Savouries</span>
+                            <span class="category-label-large">Crispy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="savouries">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/s3.jpg" alt="Namkeen" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Savouries</span>
+                            <span class="category-label-large">Crispy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="savouries">
+                    <div class="gallery-image-wrapper">
+                        <img src="images/s6.jpg" alt="Mathri" class="gallery-image">
+                        <div class="gallery-category-overlay">
+                            <span class="category-label-small">Savouries</span>
+                            <span class="category-label-large">Crispy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="includes.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Category filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            const urlParams = new URLSearchParams(window.location.search);
+            const categoryParam = urlParams.get('category') || 'all';
+
+            // Set active filter based on URL parameter on page load
+            filterButtons.forEach(btn => {
+                if (btn.dataset.category === categoryParam) {
+                    btn.classList.add('active');
+                }
+            });
+
+            // Filter items on page load
+            filterGallery(categoryParam);
+
+            // Add click event listeners to filter buttons
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const category = this.dataset.category;
+                    
+                    // Update active state
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Filter gallery
+                    filterGallery(category);
+
+                    // Update URL without page reload
+                    const newUrl = category === 'all' 
+                        ? 'gallery.html' 
+                        : `gallery.html?category=${category}`;
+                    window.history.pushState({category: category}, '', newUrl);
+                });
+            });
+
+            function filterGallery(category) {
+                galleryItems.forEach(item => {
+                    if (category === 'all' || item.dataset.category === category) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+

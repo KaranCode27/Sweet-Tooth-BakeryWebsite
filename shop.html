@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Tooth - Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Shop Hero Section -->
+    <section class="shop-hero">
+        <div class="shop-hero-content">
+            <span class="shop-label">ONLINE STORE</span>
+            <div class="shop-label-underline"></div>
+            <h1 class="shop-hero-title">Shop</h1>
+            <p class="shop-hero-text">Browse our collection of freshly baked goods, from decadent cakes to artisanal breads and sweet treats.</p>
+            <a href="index.html" class="shop-breadcrumb">
+                HOME > SHOP
+            </a>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section">
+        <div class="shop-container">
+            <div class="shop-layout">
+                <!-- Left Sidebar -->
+                <aside class="shop-sidebar">
+                    <div class="search-widget">
+                        <input type="text" id="searchInput" placeholder="Search products..." class="search-input">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+
+                    <div class="categories-widget">
+                        <h3 class="widget-title">CATEGORIES</h3>
+                        <ul class="categories-list">
+                            <li><a href="#" class="category-link active" data-category="all">All Products</a></li>
+                            <li><a href="#" class="category-link" data-category="cakes">Cakes</a></li>
+                            <li><a href="#" class="category-link" data-category="sweets">Sweets</a></li>
+                            <li><a href="#" class="category-link" data-category="chocolates">Chocolates</a></li>
+                            <li><a href="#" class="category-link" data-category="bakery">Bakery</a></li>
+                            <li><a href="#" class="category-link" data-category="savouries">Savouries</a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Main Content Area -->
+                <div class="shop-main">
+                    <div class="shop-header">
+                        <div class="shop-title-section">
+                            <h2 class="shop-page-title">Shop</h2>
+                            <p class="shop-results" id="resultsCount">Showing all 30 results</p>
+                        </div>
+                        <div class="shop-sort">
+                            <select id="sortSelect" class="sort-dropdown">
+                                <option value="default">Default sorting</option>
+                                <option value="price-low">Sort by price: low to high</option>
+                                <option value="price-high">Sort by price: high to low</option>
+                                <option value="name">Sort by name</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Products will be loaded here by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="includes.js"></script>
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>
+

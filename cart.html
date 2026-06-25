@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Tooth - Shopping Cart</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cart Page Content -->
+    <section class="cart-page-section">
+        <div class="cart-page-container">
+            <h1 class="cart-page-title">Cart</h1>
+            
+            <div class="cart-layout">
+                <!-- Left: Products Section -->
+                <div class="cart-products-section">
+                    <h2 class="section-header">PRODUCT</h2>
+                    <div id="cart-items-container" class="cart-items-list">
+                        <!-- Cart items will be loaded here by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Right: Cart Totals Section -->
+                <div class="cart-totals-section">
+                    <h2 class="section-header">CART TOTALS</h2>
+                    <div class="cart-totals-card">
+                        <div class="coupon-field">
+                            <input type="text" id="couponInput" placeholder="Add coupons" class="coupon-input">
+                            <i class="fas fa-chevron-down coupon-icon"></i>
+                        </div>
+                        <div class="estimated-total-row">
+                            <span class="estimated-label">Estimated total</span>
+                            <span id="cart-total" class="estimated-price">₹0.00</span>
+                        </div>
+                        <button class="checkout-button" onclick="checkout()">
+                            PROCEED TO CHECKOUT
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="includes.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        // Load cart items on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCartItems();
+        });
+
+        function loadCartItems() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const container = document.getElementById('cart-items-container');
+            
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-cart-message">
+                        <p>Your cart is empty. <a href="shop.html">Continue shopping</a></p>
+                    </div>
+                `;
+                updateTotal(0);
+                return;
+            }
+
+            let html = '';
+            let total = 0;
+
+            cart.forEach(item => {
+                // Calculate discount (20% for demo purposes)
+                const discountPercent = 20;
+                const originalPrice = Math.round(item.price * (100 / (100 - discountPercent)));
+                const savings = originalPrice - item.price;
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+
+                html += `
+                    <div class="cart-product-card" data-product-id="${item.id}">
+                        <div class="product-image-wrapper">
+                            <img src="${item.image}" alt="${item.name}" class="product-image">
+                        </div>
+                        <div class="product-details-wrapper">
+                            <div class="product-info">
+                                <h3 class="product-name">${item.name}</h3>
+                                <div class="product-pricing">
+                                    <span class="original-price">₹${originalPrice.toLocaleString('en-IN')}.00</span>
+                                    <span class="current-price">₹${item.price.toLocaleString('en-IN')}.00</span>
+                                    <span class="save-badge">SAVE ₹${savings.toLocaleString('en-IN')}.00</span>
+                                </div>
+                                <p class="product-description">Consectetur adipisicing elit. Soluta, impedit, saepe.</p>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn" onclick="updateQuantity(${item.id}, -1)">-</button>
+                                    <input type="number" class="qty-input" value="${item.quantity}" min="1" readonly>
+                                    <button class="qty-btn plus-btn" onclick="updateQuantity(${item.id}, 1)">+</button>
+                                </div>
+                                <a href="#" class="remove-item-link" onclick="removeFromCart(${item.id}); return false;">
+                                    <i class="fas fa-times"></i> Remove item
+                                </a>
+                            </div>
+                            <div class="product-total">
+                                <span class="total-label">TOTAL</span>
+                                <span class="total-price">₹${itemTotal.toLocaleString('en-IN')}.00</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = html;
+            updateTotal(total);
+        }
+
+        function updateTotal(subtotal) {
+            document.getElementById('cart-total').textContent = `₹${subtotal.toLocaleString('en-IN')}.00`;
+        }
+
+        function checkout() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            alert('Thank you for your order! Checkout functionality can be integrated with payment gateway.');
+        }
+    </script>
+</body>
+</html>

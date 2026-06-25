@@ -1,0 +1,166 @@
+/* Contact Page Styles */
+
+/* Page Hero Banner - Shop Style */
+.page-hero {
+    width: 100%;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    background: #0B2A4A;
+    background-image: 
+        linear-gradient(rgba(11,42,74,0.55), rgba(11,42,74,0.35)),
+        url('../images/hero2.jpg');
+    background-size: cover;
+    background-position: center center;
+    margin-top: 0;
+    padding: 8rem 2rem 6rem;
+}
+
+.page-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0, 0, 0, 0.03) 2px, rgba(0, 0, 0, 0.03) 4px),
+        repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0, 0, 0, 0.03) 2px, rgba(0, 0, 0, 0.03) 4px);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.page-hero h1 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 6rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 2;
+    margin: 0;
+}
+
+.contact-hero { min-height: 80vh; }
+
+/* Match shop/gallery hero content structure */
+.contact-hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.contact-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #fff;
+    margin-bottom: 0.5rem;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.contact-label-underline {
+    width: 60px;
+    height: 2px;
+    background: #FF8A3D;
+    margin: 0 auto 1.5rem;
+}
+
+.contact-hero-title {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 6rem;
+    font-weight: 400;
+    color: #fff;
+    margin: 0 0 1.5rem 0;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) { 
+    .page-hero h1 { font-size: 3.5rem; }
+    .page-hero { padding: 4rem 2rem 3rem; }
+}
+@media (max-width: 480px) { 
+    .page-hero h1 { font-size: 2.5rem; }
+}
+
+/* Get In Touch Contact Form */
+.contact-get-in-touch { background: #fff7f0; padding: 4rem 2rem; }
+.contact-get-in-touch { background: #F0F7FF; }
+.contact-container-narrow { max-width: 1100px; margin: 0 auto; }
+.git-header { display: flex; align-items: center; justify-content: center; margin-bottom: 2rem; }
+.contact-title { 
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 3.5rem; 
+    font-weight: 400; 
+    color: #0B2A4A; 
+    letter-spacing: 1px; 
+    text-align: center; 
+}
+.contact-subtitle { color: #777; line-height: 1.6; border-left: 2px solid #e5e5e5; padding-left: 1rem; }
+
+.contact-form-underlined { background: #fff; border-radius: 18px; box-shadow: 0 20px 40px rgba(0,0,0,0.12); padding: 2rem; border: 1px solid rgba(107,79,59,0.12); }
+.contact-form-underlined .form-grid { display: grid; grid-template-columns: 1.2fr 1.2fr 1.6fr; gap: 1.5rem 2rem; align-items: start; }
+.form-field label { display: block; font-size: 0.95rem; color: #444; margin-bottom: 0.5rem; }
+.input-underline { width: 100%; padding: 0.75rem 0; border: none; border-bottom: 2px solid #e5e5e5; outline: none; background: transparent; }
+.input-underline:focus { border-bottom-color: #FF8A3D; }
+.textarea { height: 100%; }
+.message-field { grid-column: 3 / 4; grid-row: 1 / 3; }
+
+.form-actions { grid-column: 1 / 2; display: flex; align-items: center; padding-top: 0.5rem; }
+
+.contact-form-underlined .sale-shop-btn { 
+    padding: 0.9rem 2rem; 
+    background: linear-gradient(135deg, #FF7A21, #FF9E4A); 
+    color: #fff; 
+    border: none; 
+    border-radius: 12px; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    font-weight: 400; 
+    font-family: 'Georgia', 'Times New Roman', serif;
+    cursor: pointer; 
+    transition: transform 0.2s, box-shadow 0.2s; 
+    box-shadow: 0 10px 24px rgba(255,122,33,0.35); 
+}
+.contact-form-underlined .sale-shop-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(255,122,33,0.45); }
+
+@media (max-width: 900px) {
+    .contact-form-underlined .form-grid { grid-template-columns: 1fr; }
+    .message-field { grid-column: auto; grid-row: auto; }
+}
+
+/* Contact Info Section: Hours + Social */
+.contact-info-section { background: #E6F0FA; padding: 4rem 2rem; }
+.contact-info-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: start; }
+
+/* Opening Hours Card */
+.schedule-card { background: #fff; border: 2px solid #e7e2de; box-shadow: 0 20px 40px rgba(0,0,0,0.1); padding: 1.25rem; border-radius: 16px; }
+.schedule-list { list-style: none; margin: 0; padding: 0; }
+.schedule-row { display: flex; justify-content: space-between; padding: 0.9rem 1rem; border-bottom: 1px dotted #cfc6c0; color: #333; font-size: 0.95rem; }
+.schedule-row:last-child { border-bottom: none; }
+.schedule-row span:last-child { color: #444; }
+
+/* Social Block */
+.social-block { padding-top: 0.5rem; }
+.script-title { font-family: 'Brush Script MT', 'Lucida Handwriting', cursive; font-size: 3rem; color: #6b4f3b; font-style: italic; margin-bottom: 0.75rem; }
+.script-title { color: #0B2A4A; }
+.social-desc { color: #777; line-height: 1.7; margin-bottom: 1.25rem; max-width: 520px; }
+.social-items { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.social-item { display: flex; align-items: center; gap: 0.75rem; color: #555; }
+.social-item i { color: #FF8A3D; font-size: 1.2rem; }
+
+@media (max-width: 900px) {
+  .contact-info-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .schedule-card { box-shadow: 0 12px 24px rgba(0,0,0,0.08); }
+  .script-title { font-size: 2.5rem; }
+  .social-items { grid-template-columns: 1fr; }
+}
+/* Button style overridden within form above */

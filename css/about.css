@@ -1,0 +1,464 @@
+/* About Hero Section - Shop Style with Contact Background */
+.about-hero-section {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0B2A4A;
+  background-image: 
+    linear-gradient(rgba(11,42,74,0.55), rgba(11,42,74,0.35)),
+    url('../images/aboutimg.jpg');
+  background-size: cover;
+  background-position: center center;
+  margin-top: 0;
+}
+
+.about-hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0, 0, 0, 0.03) 2px, rgba(0, 0, 0, 0.03) 4px),
+    repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0, 0, 0, 0.03) 2px, rgba(0, 0, 0, 0.03) 4px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.about-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6rem 2rem 5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+}
+
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  text-align: center;
+}
+
+.about-hero-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #EAF2FF;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.about-hero-divider-line {
+  width: 60px;
+  height: 2px;
+  background: #FF8A3D;
+  margin: 0 auto 1.5rem;
+}
+
+.about-hero-title {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 6rem;
+  font-weight: 400;
+  color: #fff;
+  margin: 0 0 1.5rem 0;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.about-hero-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 auto 2.5rem;
+  max-width: 600px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.about-breadcrumb-btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  font-size: 0.85rem;
+  font-weight: 400;
+  background: #ff6b35;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.about-breadcrumb-btn:hover {
+  background: #e55a2b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.4);
+}
+
+
+/* Responsive Design for Hero */
+@media (max-width: 1024px) {
+  .about-hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .about-hero-container {
+    padding: 6rem 2rem 5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero-title {
+    font-size: 3rem;
+  }
+  
+  .about-hero-text {
+    font-size: 1rem;
+  }
+  
+  .about-hero-container {
+    padding: 5rem 1.5rem 4rem;
+  }
+  
+}
+
+@media (max-width: 480px) {
+  .about-hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .about-hero-label {
+    font-size: 0.8rem;
+  }
+  
+  .about-breadcrumb-btn {
+    padding: 0.9rem 2rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* About Sweet Tooth Section */
+.about-sweet-tooth-section {
+  background: #fff;
+  padding: 6rem 2rem;
+  width: 100%;
+  position: relative;
+}
+
+.about-sweet-tooth-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-sweet-tooth-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-sweet-tooth-title {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: #0B2A4A;
+  margin: 0 0 2rem 0;
+  letter-spacing: 1px;
+}
+
+.about-sweet-tooth-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 3rem;
+}
+
+.divider-line-dark {
+  width: 50px;
+  height: 2px;
+  background: #FF8A3D;
+  display: block;
+}
+
+.divider-diamond-dark {
+  width: 10px;
+  height: 10px;
+  background: #FF8A3D;
+  transform: rotate(45deg);
+  display: block;
+  flex-shrink: 0;
+}
+
+.about-sweet-tooth-text {
+  text-align: left;
+  color: #555;
+  line-height: 1.8;
+}
+
+.about-sweet-tooth-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #666;
+}
+
+.about-sweet-tooth-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design for About Sweet Tooth Section */
+@media (max-width: 768px) {
+  .about-sweet-tooth-section {
+  padding: 4rem 2rem;
+}
+
+  .about-sweet-tooth-title {
+    font-size: 2.8rem;
+  }
+
+  .about-sweet-tooth-text p {
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .about-sweet-tooth-divider {
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-sweet-tooth-section {
+    padding: 3rem 1.5rem;
+  }
+
+  .about-sweet-tooth-title {
+    font-size: 2.2rem;
+  }
+
+  .about-sweet-tooth-text {
+    text-align: center;
+  }
+
+  .about-sweet-tooth-text p {
+    font-size: 0.95rem;
+  }
+}
+
+/* About Features Section */
+.about-features-section {
+  background: #fff;
+  padding: 6rem 2rem;
+  width: 100%;
+  position: relative;
+}
+
+.about-features-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-features-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.features-divider-line {
+  width: 60px;
+  height: 2px;
+  background: #ff8c42;
+  margin: 0 auto 1.5rem;
+}
+
+.features-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.features-title {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: #333;
+  margin: 0 0 1rem 0;
+  line-height: 1.3;
+  letter-spacing: 1px;
+}
+
+.features-subtitle {
+  font-size: 1.1rem;
+  color: #888;
+  font-style: italic;
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.about-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4rem;
+  margin-top: 4rem;
+}
+
+.about-feature-block {
+  text-align: center;
+  position: relative;
+}
+
+.feature-icon-wrapper {
+  margin-bottom: 2rem;
+  display: inline-block;
+}
+
+.feature-icon {
+  font-size: 3.5rem;
+  color: #0B2A4A;
+  border: 2px solid #0B2A4A;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+.about-feature-block:hover .feature-icon {
+  color: #FF8A3D;
+  border-color: #FF8A3D;
+  transform: scale(1.05);
+}
+
+.feature-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 1.5rem 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  line-height: 1.3;
+}
+
+.feature-description {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7;
+  margin: 0 0 1.5rem 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.feature-separator {
+  margin-top: 2rem;
+}
+
+.feature-separator-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.feature-separator-dots::before {
+  content: '• • •';
+  color: #ccc;
+  font-size: 1.2rem;
+  letter-spacing: 0.5rem;
+}
+
+.feature-separator-line {
+  width: 40px;
+  height: 2px;
+  background: #ff8c42;
+  margin: 0 auto;
+}
+
+/* Responsive Design for Features Section */
+@media (max-width: 1024px) {
+  .about-features-grid {
+    gap: 3rem;
+}
+
+  .features-title {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-features-section {
+    padding: 4rem 2rem;
+  }
+
+  .about-features-grid {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+}
+
+  .features-title {
+    font-size: 2.5rem;
+  }
+
+  .feature-icon {
+    font-size: 3rem;
+    width: 100px;
+    height: 100px;
+  }
+  
+  .about-features-header {
+    margin-bottom: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-features-section {
+    padding: 3rem 1.5rem;
+  }
+
+  .features-title {
+    font-size: 2rem;
+  }
+  
+  .features-subtitle {
+    font-size: 1rem;
+  }
+
+  .feature-icon {
+    font-size: 2.5rem;
+    width: 90px;
+    height: 90px;
+  }
+
+  .feature-title {
+    font-size: 1.3rem;
+  }
+
+  .feature-description {
+    font-size: 0.95rem;
+  }
+}
